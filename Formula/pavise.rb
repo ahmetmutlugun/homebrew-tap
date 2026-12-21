@@ -1,28 +1,28 @@
 class Pavise < Formula
   desc "Fast static security analyzer for iOS IPA files"
   homepage "https://pavise.app"
-  version "0.2.0"
+  version "0.3.0"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ahmetmutlugun/pavise/releases/download/v0.2.0/pavise-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "97784b7dffcda356a718733044b68e6b26180730075b0b5d2aa83dec62802288"
+      url "https://github.com/ahmetmutlugun/pavise/releases/download/v0.3.0/pavise-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ccf872f1d970966e76c99062aaf14d6d6249ad6c65fdbe6d0760977677a5fbb7"
     end
     on_intel do
-      url "https://github.com/ahmetmutlugun/pavise/releases/download/v0.2.0/pavise-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "12f7aa2f7d96b334df25d29d8ae886f65685d748d2f1988e6be6fe5b9fa17be5"
+      url "https://github.com/ahmetmutlugun/pavise/releases/download/v0.3.0/pavise-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "48410b9e04dbae99e8de2f7d973ddba90465640e6da31b87ef62594dfd610859"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ahmetmutlugun/pavise/releases/download/v0.2.0/pavise-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "489a90bf8ac26d65ea94a18bcc00d29a3e463c055fab8edadf7214aaa12788af"
+      url "https://github.com/ahmetmutlugun/pavise/releases/download/v0.3.0/pavise-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d6c52a21fdedb9f5bffeff24fd31019a99323138612530beca94a5316fd86e25"
     end
     on_intel do
-      url "https://github.com/ahmetmutlugun/pavise/releases/download/v0.2.0/pavise-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3507717bcca8cc84b5c607d1227f362764a9b97879653184ea25ac6946c8772c"
+      url "https://github.com/ahmetmutlugun/pavise/releases/download/v0.3.0/pavise-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b99094970c10ac95c1498111fa649b203055f2f8c11604120766f2b511f249e2"
     end
   end
 
